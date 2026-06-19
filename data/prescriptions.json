@@ -1,0 +1,10 @@
+[
+  {
+    "id": "rx-1",
+    "patientId": "AH001",
+    "doctorName": "Dr. Rajesh Kumar",
+    "date": "2026-05-15",
+    "medicines": "Paracetamol 500mg - 1 tab twice daily for 3 days\nVitamin D3 60K - 1 tab weekly for 4 weeks",
+    "notes": "Take medicines after food. Follow up after 2 weeks."
+  }
+]

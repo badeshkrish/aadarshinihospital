@@ -1,0 +1,502 @@
+{
+  "header": {
+    "hospitalName": "Aadarshini Hospital",
+    "logoText": "AH",
+    "emergencyNumber": "7010096929",
+    "navItems": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Departments",
+        "href": "/departments"
+      },
+      {
+        "label": "Doctors",
+        "href": "/doctors"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Facilities",
+        "href": "/facilities"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "label": "Activities & Offers",
+        "href": "/activities"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ]
+  },
+  "hero": {
+    "tagline": "Caring For You, For Life",
+    "subtitle": "Your trusted healthcare partner in Marandahalli, Tamil Nadu",
+    "bannerImage": "/images/hospital-hero-banner-hd.jpg",
+    "quickServices": [
+      {
+        "title": "General Medicine",
+        "description": "Comprehensive primary healthcare",
+        "icon": "stethoscope"
+      },
+      {
+        "title": "Pharmacy",
+        "description": "pharmacy with all medicines",
+        "icon": "pill"
+      },
+      {
+        "title": "Laboratory",
+        "description": "Advanced diagnostic lab services",
+        "icon": "flask"
+      }
+    ]
+  },
+  "about": {
+    "introduction": "Aadarshini Hospital is a leading specialty healthcare facility located in Marandahalli, Tamil Nadu. We are committed to providing compassionate, high-quality medical care to our community with state-of-the-art facilities and experienced medical professionals.",
+    "vision": "To be the most trusted healthcare provider in the region, delivering excellence in patient care through innovation and compassion.",
+    "mission": "To provide accessible, affordable, and quality healthcare services to every patient with dignity, respect, and personalized attention.",
+    "chairmanName": "Dr. K.BADESHWARAPPA",
+    "chairmanMessage": "Welcome to Aadarshini Hospital. Our journey began with a simple vision — to make quality healthcare accessible to everyone in our community. Today, we stand proud as a beacon of hope and healing, serving thousands of patients with dedication and care.",
+    "achievements": [
+      "Serving the community since establishment with excellence",
+      "specialty hospital with experienced doctors",
+      "10,000+ Patients Treated Successfully Providing quality healthcare with compassion and excellence.",
+      "Experienced Medical Team: Dedicated doctors, nurses, and healthcare professionals delivering expert care.",
+      "Patient-centric approach to healthcare",
+      "Trusted by the Community: Serving families with reliable and affordable healthcare services."
+    ]
+  },
+  "departments": [
+    {
+      "id": "dept-1",
+      "name": "General Medicine",
+      "description": "Comprehensive diagnosis and treatment for common illnesses and chronic conditions.",
+      "icon": "stethoscope"
+    },
+    {
+      "id": "dept-2",
+      "name": "Pediatrics",
+      "description": "Specialized care for infants, children, and adolescents.",
+      "icon": "baby"
+    },
+    {
+      "id": "dept-3",
+      "name": "Gynecology",
+      "description": "Women's health services including maternity and reproductive care.",
+      "icon": "heart"
+    },
+    {
+      "id": "dept-4",
+      "name": "Orthopedics",
+      "description": "Treatment for bone, joint, and musculoskeletal disorders.",
+      "icon": "bone"
+    },
+    {
+      "id": "dept-5",
+      "name": "ENT",
+      "description": "Ear, nose, and throat specialist care and surgeries.",
+      "icon": "ear"
+    },
+    {
+      "id": "dept-6",
+      "name": "Dermatology",
+      "description": "Skin, hair, and nail treatments and cosmetic procedures.",
+      "icon": "sparkles"
+    },
+    {
+      "id": "dept-7",
+      "name": "Dental Care",
+      "description": "Complete dental services from routine checkups to advanced procedures.",
+      "icon": "smile"
+    },
+    {
+      "id": "dept-8",
+      "name": "Physiotherapy",
+      "description": "Rehabilitation and physical therapy for recovery and wellness.",
+      "icon": "activity"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-6",
+      "name": "Dr. K. Badeshwarappa",
+      "photo": "/images/doctor-6.jpg",
+      "qualification": "MBBS, PG Dip Paediatrics, MCC Diab.,",
+      "experience": "7+ Years",
+      "specialization": "GENERAL , PAEDIATRICS, DIABETOLOGY",
+      "departmentId": "dept-6"
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-4",
+      "title": "Laboratory Services",
+      "description": "Advanced diagnostic testing",
+      "href": "/facilities",
+      "icon": "flask"
+    },
+    {
+      "id": "svc-5",
+      "title": "OPD Services",
+      "description": "Outpatient consultation and treatment",
+      "href": "/contact",
+      "icon": "building"
+    }
+  ],
+  "statistics": [
+    {
+      "id": "stat-1",
+      "value": 10000,
+      "suffix": "+",
+      "label": "Patients Treated",
+      "icon": "heart-pulse"
+    },
+    {
+      "id": "stat-2",
+      "value": 8,
+      "suffix": "+",
+      "label": "Departments",
+      "icon": "building"
+    },
+    {
+      "id": "stat-3",
+      "value": 100,
+      "suffix": "+",
+      "label": "Lab Tests",
+      "icon": "flask"
+    },
+    {
+      "id": "stat-4",
+      "value": 7,
+      "suffix": "+",
+      "label": "Years of Service",
+      "icon": "activity"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "id": "why-1",
+      "title": "Expert Doctors",
+      "description": "Experienced specialists across multiple departments delivering compassionate, patient-focused care.",
+      "icon": "stethoscope"
+    },
+    {
+      "id": "why-3",
+      "title": "Affordable Care",
+      "description": "Quality healthcare at reasonable prices with transparent billing and genuine medicines.",
+      "icon": "heart"
+    },
+    {
+      "id": "why-4",
+      "title": "Modern Facilities",
+      "description": "Well-equipped pharmacy, laboratory, OPD, and diagnostic services under one roof.",
+      "icon": "building"
+    },
+    {
+      "id": "why-5",
+      "title": "Patient First",
+      "description": "Personalized treatment plans, friendly staff, and a comfortable healing environment.",
+      "icon": "heart-pulse"
+    },
+    {
+      "id": "why-6",
+      "title": "Trusted Community",
+      "description": "Serving Marandahalli and surrounding areas with dedication, trust, and excellence.",
+      "icon": "clipboard"
+    }
+  ],
+  "googleReviews": {
+    "rating": 4.8,
+    "totalReviews": 120,
+    "placeUrl": "https://www.google.com/maps/search/Aadarshini+Hospital+Marandahalli",
+    "highlights": [
+      "Excellent doctor care",
+      "Clean hospital",
+      "Affordable treatment",
+      "Friendly staff"
+    ]
+  },
+  "facilities": [
+    {
+      "id": "fac-1",
+      "name": "Pharmacy",
+      "description": "Fully stocked in-house pharmacy with genuine medicines at affordable prices.",
+      "icon": "pill"
+    },
+    {
+      "id": "fac-2",
+      "name": "Health Checkups",
+      "description": "Comprehensive health screening packages for preventive care.",
+      "icon": "clipboard"
+    },
+    {
+      "id": "fac-3",
+      "name": "General Health Care",
+      "description": "Complete primary healthcare services for all age groups.",
+      "icon": "heart-pulse"
+    },
+    {
+      "id": "fac-4",
+      "name": "Laboratory",
+      "description": "Modern diagnostic lab with accurate and timely test results.",
+      "icon": "flask"
+    },
+    {
+      "id": "fac-6",
+      "name": "OPD Services",
+      "description": "Outpatient department with comfortable waiting areas.",
+      "icon": "building"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "patientName": "Ramesh K.",
+      "review": "Excellent care and friendly staff. Dr. Badeshwarappa treated my father with great compassion. Highly recommended.",
+      "rating": 5,
+      "date": "2025-12-15"
+    },
+    {
+      "id": "test-2",
+      "patientName": "Sunita M.",
+      "review": "The pediatric care was outstanding. The doctors and nurses were very caring and attentive to my child's needs.",
+      "rating": 5,
+      "date": "2025-11-20"
+    },
+    {
+      "id": "test-3",
+      "patientName": "Karthik R.",
+      "review": "Clean facilities, quick diagnosis, and excellent treatment. Thank you to the entire Aadarshini Hospital team.",
+      "rating": 5,
+      "date": "2025-10-08"
+    },
+    {
+      "id": "test-4",
+      "patientName": "Lakshmi P.",
+      "review": "Affordable healthcare with facilities. The pharmacy has all medicines we need.",
+      "rating": 4,
+      "date": "2025-09-25"
+    },
+    {
+      "id": "test-1781417546232",
+      "patientName": "Raja",
+      "review": "\"I have been receiving treatment for diabetes at Aadarshini Hospital, and I am very satisfied with the care provided. The doctors explained my condition clearly and guided me on medications, diet, and lifestyle changes. The nursing staff were friendly, supportive, and always available to help. My blood sugar levels have improved significantly with their treatment and regular follow-ups. The hospital is clean, well-maintained, and provides excellent patient care. I highly recommend Aadarshini Hospital to anyone seeking quality diabetes treatment.",
+      "rating": 5,
+      "date": "2026-06-14"
+    },
+    {
+      "id": "test-1781417709380",
+      "patientName": "Sakthiyamma",
+      "review": "\"Excellent diabetes care. Professional doctors, caring staff, and effective treatment. My sugar levels are now well controlled. Highly recommended!\"",
+      "rating": 5,
+      "date": "2026-06-14"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Hospital Front View",
+      "image": "/images/gallery-1.jpg",
+      "category": "hospital",
+      "type": "image"
+    },
+    {
+      "id": "gal-2",
+      "title": "Reception Area",
+      "image": "/images/gallery-2.jpg",
+      "category": "hospital",
+      "type": "image"
+    },
+    {
+      "id": "gal-3",
+      "title": "OPD Waiting Area",
+      "image": "/images/gallery-3.jpg",
+      "category": "hospital",
+      "type": "image"
+    },
+    {
+      "id": "gal-4",
+      "title": "Medical Team",
+      "image": "/images/gallery-4.jpg",
+      "category": "doctors",
+      "type": "image"
+    },
+    {
+      "id": "gal-5",
+      "title": "Free Health Camp 2025",
+      "image": "/images/gallery-5.jpg",
+      "category": "events",
+      "type": "image"
+    },
+    {
+      "id": "gal-6",
+      "title": "Blood Donation Camp",
+      "image": "/images/gallery-6.jpg",
+      "category": "events",
+      "type": "image"
+    }
+  ],
+  "activitiesOffers": {
+    "pageTitle": "Daily Activities & Offers",
+    "pageSubtitle": "Stay updated with our hospital programs, health camps, and special packages",
+    "activitiesHeading": "Daily Hospital Activities",
+    "offersHeading": "Special Offers & Health Packages"
+  },
+  "dailyActivities": [
+    {
+      "id": "act-1",
+      "title": "Morning OPD Consultation",
+      "description": "General medicine and specialist consultations with experienced doctors every morning.",
+      "schedule": "Mon – Sat · 9:30 AM – 1:00 PM",
+      "icon": "stethoscope",
+      "isActive": true
+    },
+    {
+      "id": "act-2",
+      "title": "Evening OPD Hours",
+      "description": "Walk-in consultations and follow-up visits for working patients and families.",
+      "schedule": "Mon – Sat · 5:00 PM – 9:00 PM",
+      "icon": "building",
+      "isActive": true
+    },
+    {
+      "id": "act-3",
+      "title": "Laboratory & Diagnostic Services",
+      "description": "Blood tests, ECG, and essential diagnostics with quick report turnaround.",
+      "schedule": "Daily · 9:30 AM – 8:30 PM",
+      "icon": "flask",
+      "isActive": true
+    },
+    {
+      "id": "act-4",
+      "title": "Pharmacy Services",
+      "description": "In-house pharmacy with genuine medicines and guidance from our staff.",
+      "schedule": "Daily · 9:30 AM – 9:00 PM",
+      "icon": "pill",
+      "isActive": true
+    },
+    {
+      "id": "act-5",
+      "title": "Diabetes & BP Monitoring",
+      "description": "Regular sugar and blood pressure checks with doctor advice for chronic care patients.",
+      "schedule": "Mon – Sat · 10:00 AM – 6:00 PM",
+      "icon": "activity",
+      "isActive": true
+    },
+    {
+      "id": "act-6",
+      "title": "Pediatric Care",
+      "description": "Child health checkups, vaccinations, and treatment for common childhood illnesses.",
+      "schedule": "Mon – Sat · 10:00 AM – 7:00 PM",
+      "icon": "baby",
+      "isActive": true
+    }
+  ],
+  "offers": [
+    {
+      "id": "off-1",
+      "title": "Free Blood Pressure Check",
+      "description": "Complimentary blood pressure monitoring for all walk-in patients at our reception desk.",
+      "discountLabel": "FREE",
+      "validUntil": "Ongoing",
+      "terms": "One complimentary check per patient per day.",
+      "isActive": true,
+      "featured": true
+    },
+    {
+      "id": "off-2",
+      "title": "Senior Citizen Health Package",
+      "description": "Special consultation rates and priority OPD service for patients aged 60 and above.",
+      "discountLabel": "15% OFF",
+      "validUntil": "31 Dec 2026",
+      "terms": "Valid on OPD consultation charges. ID proof required.",
+      "isActive": true,
+      "featured": false
+    },
+    {
+      "id": "off-3",
+      "title": "Diabetes Care Follow-up",
+      "description": "Reduced follow-up consultation fee for registered diabetes patients on monthly visits.",
+      "discountLabel": "20% OFF",
+      "validUntil": "30 Sep 2026",
+      "terms": "Applicable on follow-up visits within 30 days of previous consultation.",
+      "isActive": true,
+      "featured": false
+    },
+    {
+      "id": "off-4",
+      "title": "Basic Health Checkup Package",
+      "description": "Includes consultation, blood sugar, and blood pressure screening at a bundled price.",
+      "discountLabel": "₹499",
+      "validUntil": "Ongoing",
+      "terms": "Package price inclusive of basic tests. Additional tests charged separately.",
+      "isActive": true,
+      "featured": true
+    }
+  ],
+  "seo": {
+    "metaTitle": "Aadarshini Hospital | Best Specialty Hospital in Marandahalli",
+    "metaDescription": "Aadarshini Hospital in Marandahalli, Tamil Nadu offers expert doctors, pediatrics, diabetology & affordable treatment. Call 7010096929.",
+    "keywords": "Aadarshini Hospital, hospital Marandahalli, hospital Tamil Nadu, pediatrics, diabetology, general medicine, best hospital Dharmapuri",
+    "ogImage": "/images/hospital-hero-banner-hd.jpg"
+  },
+  "contact": {
+    "address": "Old Bus Stand, Vellisandai Main Road, Marandahalli, Tamil Nadu 636806",
+    "phone": "7010096929",
+    "email": "aadarshinihospital@gmail.com",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.5!2d78.0!3d12.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAwJzAwLjAiTiA3OMKwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000",
+    "workingHours": "Sun - Sat: 9:30 AM - 9:00 PM  "
+  },
+  "footer": {
+    "quickLinks": [
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Departments",
+        "href": "/departments"
+      },
+      {
+        "label": "Doctors",
+        "href": "/doctors"
+      },
+      {
+        "label": "Activities & Offers",
+        "href": "/activities"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "socialMedia": [
+      {
+        "platform": "Facebook",
+        "url": "https://facebook.com/aadarshinihospital"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://instagram.com/aadarshinihospital"
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://youtube.com/aadarshinihospital"
+      }
+    ],
+    "copyright": "© 2026 Aadarshini Hospital. All Rights Reserved."
+  }
+}

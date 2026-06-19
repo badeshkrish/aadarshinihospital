@@ -1,0 +1,7 @@
+[
+  { "id": "med-1", "name": "Paracetamol 500mg", "category": "Analgesic", "batchNo": "PCM2026A", "quantity": 500, "unitPrice": 2, "expiryDate": "2027-06-30", "gst": 5 },
+  { "id": "med-2", "name": "Amoxicillin 500mg", "category": "Antibiotic", "batchNo": "AMX2026B", "quantity": 200, "unitPrice": 8, "expiryDate": "2027-03-15", "gst": 5 },
+  { "id": "med-3", "name": "Omeprazole 20mg", "category": "Antacid", "batchNo": "OMP2026C", "quantity": 300, "unitPrice": 5, "expiryDate": "2027-09-20", "gst": 5 },
+  { "id": "med-4", "name": "Metformin 500mg", "category": "Antidiabetic", "batchNo": "MET2026D", "quantity": 400, "unitPrice": 3, "expiryDate": "2027-12-01", "gst": 5 },
+  { "id": "med-5", "name": "Cetirizine 10mg", "category": "Antihistamine", "batchNo": "CET2026E", "quantity": 250, "unitPrice": 4, "expiryDate": "2027-08-10", "gst": 5 }
+]

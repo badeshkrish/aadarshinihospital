@@ -1,0 +1,685 @@
+[
+  {
+    "id": "bill-1781694110533-olks5",
+    "billNumber": "OP-2026-001",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 100,
+    "gstAmount": 0,
+    "total": 100,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-001",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=100.00&cu=INR&tn=OP-2026-001",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781694140954-dky8o",
+    "billNumber": "OP-2026-002",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 100,
+    "gstAmount": 0,
+    "total": 100,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-002",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=100.00&cu=INR&tn=OP-2026-002",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781694171313-y9stb",
+    "billNumber": "OP-2026-003",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      },
+      {
+        "name": "Dressing Fee",
+        "quantity": 1,
+        "price": 50,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 150,
+    "gstAmount": 0,
+    "total": 150,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-003",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=150.00&cu=INR&tn=OP-2026-003",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781694201677-snaza",
+    "billNumber": "OP-2026-004",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      },
+      {
+        "name": "Dressing Fee",
+        "quantity": 1,
+        "price": 50,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 150,
+    "gstAmount": 0,
+    "total": 150,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-004",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=150.00&cu=INR&tn=OP-2026-004",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781694232024-nusy8",
+    "billNumber": "OP-2026-005",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      },
+      {
+        "name": "Dressing Fee",
+        "quantity": 1,
+        "price": 50,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 150,
+    "gstAmount": 0,
+    "total": 150,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-005",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=150.00&cu=INR&tn=OP-2026-005",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781694262347-d54tv",
+    "billNumber": "OP-2026-006",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0002",
+    "patientName": "Mr a",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0002",
+      "prefix": "Mr",
+      "name": "a",
+      "age": "22",
+      "sex": "Male",
+      "address": "mar",
+      "contactNo": "9876543210",
+      "symptoms": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Body Pain"
+      ],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "12/90",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:30"
+    },
+    "items": [
+      {
+        "name": "Paracetamol",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "before_food"
+      },
+      {
+        "name": "Ibuprofen",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Amoxicillin",
+        "quantity": 1,
+        "price": 0,
+        "gst": 0,
+        "mealTiming": "after_food"
+      },
+      {
+        "name": "Doctor Fee",
+        "quantity": 1,
+        "price": 100,
+        "gst": 0,
+        "mealTiming": ""
+      },
+      {
+        "name": "Dressing Fee",
+        "quantity": 1,
+        "price": 50,
+        "gst": 0,
+        "mealTiming": ""
+      }
+    ],
+    "subtotal": 150,
+    "gstAmount": 0,
+    "total": 150,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:30",
+    "qrCode": "OP-2026-006",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=150.00&cu=INR&tn=OP-2026-006",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781695056636-kwb6b",
+    "billNumber": "OP-2026-007",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0003",
+    "patientName": "Mr",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0003",
+      "prefix": "Mr",
+      "name": "",
+      "age": "",
+      "sex": "Male",
+      "address": "",
+      "contactNo": "",
+      "symptoms": [],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "16:47"
+    },
+    "items": [],
+    "subtotal": 0,
+    "gstAmount": 0,
+    "total": 0,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 16:47",
+    "qrCode": "OP-2026-007",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=0.00&cu=INR&tn=OP-2026-007",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781708379488-no57u",
+    "billNumber": "OP-2026-008",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0004",
+    "patientName": "Mr",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0004",
+      "prefix": "Mr",
+      "name": "",
+      "age": "",
+      "sex": "Male",
+      "address": "",
+      "contactNo": "",
+      "symptoms": [],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "20:29"
+    },
+    "items": [],
+    "subtotal": 0,
+    "gstAmount": 0,
+    "total": 0,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 20:29",
+    "qrCode": "OP-2026-008",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=0.00&cu=INR&tn=OP-2026-008",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781709462629-u8wjb",
+    "billNumber": "OP-2026-009",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0005",
+    "patientName": "Mr",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0005",
+      "prefix": "Mr",
+      "name": "",
+      "age": "",
+      "sex": "Male",
+      "address": "",
+      "contactNo": "",
+      "symptoms": [],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "20:46"
+    },
+    "items": [],
+    "subtotal": 0,
+    "gstAmount": 0,
+    "total": 0,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 20:46",
+    "qrCode": "OP-2026-009",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=0.00&cu=INR&tn=OP-2026-009",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781711938251-i7q3c",
+    "billNumber": "OP-2026-010",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0006",
+    "patientName": "Mr",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0006",
+      "prefix": "Mr",
+      "name": "",
+      "age": "",
+      "sex": "Male",
+      "address": "",
+      "contactNo": "",
+      "symptoms": [],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "21:28"
+    },
+    "items": [],
+    "subtotal": 0,
+    "gstAmount": 0,
+    "total": 0,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 21:28",
+    "qrCode": "OP-2026-010",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=0.00&cu=INR&tn=OP-2026-010",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  },
+  {
+    "id": "bill-1781711963917-o9wai",
+    "billNumber": "OP-2026-011",
+    "createdAt": "2026-06-17",
+    "patientId": "AH0007",
+    "patientName": "Mr",
+    "type": "OP",
+    "patientDetails": {
+      "patientId": "AH0007",
+      "prefix": "Mr",
+      "name": "",
+      "age": "",
+      "sex": "Male",
+      "address": "",
+      "contactNo": "",
+      "symptoms": [],
+      "diagnosis": "",
+      "vitals": {
+        "bp": "",
+        "weight": "",
+        "temperature": "",
+        "pulse": "",
+        "spo2": ""
+      },
+      "visitDate": "2026-06-17",
+      "visitTime": "21:29"
+    },
+    "items": [],
+    "subtotal": 0,
+    "gstAmount": 0,
+    "total": 0,
+    "paymentStatus": "pending",
+    "visitDateTime": "2026-06-17 21:29",
+    "qrCode": "OP-2026-011",
+    "upiId": "badeshkrish1@ybl",
+    "upiPaymentUrl": "upi://pay?pa=badeshkrish1%40ybl&pn=Aadarshini+Hospital&am=0.00&cu=INR&tn=OP-2026-011",
+    "prescriptionNotes": "",
+    "doctorName": "Dr. K. Badeshwarappa",
+    "doctorQualification": "MBBS, PG Dip Paediatrics, MCC Diab.",
+    "doctorSpecialization": "General Physician, Paediatrics, Diabetology"
+  }
+]

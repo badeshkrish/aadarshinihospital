@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lab-1",
+    "patientId": "AH001",
+    "testName": "Complete Blood Count",
+    "date": "2026-05-15",
+    "result": "Normal - All parameters within range",
+    "status": "Completed",
+    "fileUrl": "/reports/cbc-report.pdf"
+  },
+  {
+    "id": "lab-2",
+    "patientId": "AH001",
+    "testName": "Blood Sugar (Fasting)",
+    "date": "2026-05-15",
+    "result": "95 mg/dL - Normal",
+    "status": "Completed",
+    "fileUrl": "/reports/blood-sugar-report.pdf"
+  }
+]

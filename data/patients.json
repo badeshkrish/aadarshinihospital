@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pat-1",
+    "patientId": "AH001",
+    "name": "Demo Patient",
+    "email": "demo@patient.com",
+    "phone": "9876543210",
+    "password": "demo123",
+    "dateOfBirth": "1990-05-15",
+    "gender": "Male",
+    "address": "Marandahalli, Tamil Nadu",
+    "registeredAt": "2025-01-10"
+  }
+]
